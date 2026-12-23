@@ -1,5 +1,5 @@
 db-dtypes==1.3.0
-fsspec==2023.9.0
+fsspec==2026.6.0
 gcsfs==2023.9.0
 google-auth==2.22.0
 google-cloud-bigquery==3.26.0
